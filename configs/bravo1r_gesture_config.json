@@ -1,0 +1,63 @@
+{
+    "downsampling_factor": 8,
+    "device": "cuda",
+    "subject": "bravo1r",
+    "chans": 253,
+    "feature_streams": 2,
+    "pretrained_model": null,
+    "val_numfolds": 10,
+    "test_numfolds": 10,
+    "batch_size": 16,
+    "patience": 5,
+    "min_epochs": 10,
+    "max_epochs": 120,
+    "model_name": "CnnRnn",
+    "learning_rate": 0.0005,
+    "weight_decay": 0,
+    "model_params": {
+        "rnn_dim": 274,
+        "KS": 4,
+        "num_layers": 2,
+        "dropout": 0.54,
+        "n_targ": 5,
+        "bidirectional": true,
+        "in_channels": 506
+    },
+    "inds": [
+        600,
+        1600
+    ],
+    "ensemble": true,
+    "jitter": false,
+    "jits": [
+        -0.33,
+        -0.25,
+        0,
+        0.25,
+        0.33
+    ],
+    "fig_save_path": null,
+    "model_save_path": null,
+    "model_classes": [
+        "Wave",
+        "Shake hands",
+        "Nod head yes",
+        "Clap",
+        "rest"
+    ],
+    "test_splits": 10,
+    "label_mapping": {
+        "5555": 5840,
+        "5556": 5842,
+        "5557": 5840,
+        "5558": 5842,
+        "5559": 5840,
+        "5560": 5842,
+        "5561": 5844,
+        "5562": 5847,
+        "5563": 5844,
+        "5564": 5847,
+        "5565": 5844,
+        "5566": 5847
+    }
+}

@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+torch
+jupyter
+ipykernel
+statsmodels
+matplotlib_venn

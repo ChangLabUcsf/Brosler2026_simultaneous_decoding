@@ -1,0 +1,64 @@
+{
+    "downsampling_factor": 6,
+    "device": "cuda",
+    "subject": "bravo1r",
+    "chans": 253,
+    "feature_streams": 2,
+    "pretrained_model": null,
+    "val_numfolds": 10,
+    "test_numfolds": 10,
+    "batch_size": 16,
+    "use_wandb": true,
+    "patience": 5,
+    "min_epochs": 10,
+    "max_epochs": 120,
+    "model_name": "CnnRnn",
+    "learning_rate": 0.0005,
+    "weight_decay": 0,
+    "model_params": {
+        "rnn_dim": 274,
+        "KS": 4,
+        "num_layers": 2,
+        "dropout": 0.54,
+        "n_targ": 5,
+        "bidirectional": true,
+        "in_channels": 506
+    },
+    "inds": [
+        400,
+        1400
+    ],
+    "ensemble": true,
+    "jitter": false,
+    "jits": [
+        -0.33,
+        -0.25,
+        0,
+        0.25,
+        0.33
+    ],
+    "fig_save_path": null,
+    "model_save_path": null,
+    "model_classes": [
+        "Hello",
+        "Nice to meet you",
+        "Welcome",
+        "Yes",
+        "I'm glad you're here"
+    ],
+    "label_mapping": {
+        "5555": 5550,
+        "5556": 5550,
+        "5557": 5551,
+        "5558": 5551,
+        "5559": 5552,
+        "5560": 5552,
+        "5561": 5552,
+        "5562": 5552,
+        "5563": 5553,
+        "5564": 5553,
+        "5565": 5554,
+        "5566": 5554
+    },
+    "test_splits": 10,
+}
